@@ -1,0 +1,151 @@
+orden_id,cliente,transportista,horas_transito,monto_usd,tipo_anomalia
+ORD-0103,Almacenes Pepe,Andres Garcia,33,8870.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0020,Almacenes José,Jorge Rodriguez,10,8710.0,ALERTA: Entregado sin facturar
+ORD-0114,Ferreteria Fierro,Jorge Rodriguez,30,8703.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0126,Importadora Lopez,Jorge Rodriguez,5,8685.0,AUDITORIA: Falta foto de respaldo
+ORD-0231,Almacenes Pepe,Jorge Rodriguez,34,8668.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0498,Ferreteria Fierro,Juan Carlos,23,8654.0,AUDITORIA: Falta foto de respaldo
+ORD-0000,Ferreteria Fierro,Jorge Rodriguez,22,8645.0,ALERTA: Entregado sin facturar
+ORD-0400,Almacenes Pepe,Luis Perez,33,8563.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0093,Tienda Hernandez,Andres Garcia,36,8400.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0310,Importadora Lopez,Jorge Rodriguez,35,8314.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0136,Almacenes José,Jorge Rodriguez,4,8210.0,AUDITORIA: Falta foto de respaldo
+ORD-0263,Importadora Fernando,Andres Garcia,34,8181.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0132,Importadora Fernando,Luis Perez,32,8171.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0394,Tienda Hernandez,Andres Garcia,26,8141.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0435,Importadora Fernando,Andres Garcia,25,8112.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0045,Almacenes Pepe,Juan Carlos,36,8083.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0448,Almacenes Pepe,Andres Garcia,29,7841.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0246,Importadora Lopez,Luis Perez,24,7783.0,ALERTA: Entregado sin facturar
+ORD-0416,Importadora Lopez,Luis Perez,24,7673.0,AUDITORIA: Falta foto de respaldo
+ORD-0376,Almacenes José,Juan Carlos,28,7599.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0211,Almacenes Pepe,Jorge Rodriguez,21,7480.0,ALERTA: Entregado sin facturar
+ORD-0496,Almacenes Pepe,Juan Carlos,26,7477.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0244,Importadora Fernando,Luis Perez,29,7261.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0063,Tienda Hernandez,Jorge Rodriguez,28,7178.0,ALERTA: Entregado sin facturar
+ORD-0034,Ferreteria Fierro,Juan Carlos,25,7016.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0105,Importadora Fernando,Juan Carlos,29,6966.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0348,Importadora Fernando,Andres Garcia,26,6910.0,ALERTA: Entregado sin facturar
+ORD-0047,Ferreteria Fierro,Jorge Rodriguez,25,6872.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0477,Almacenes Pepe,Juan Carlos,31,6867.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0227,Almacenes José,Andres Garcia,25,6740.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0128,Importadora Fernando,Jorge Rodriguez,4,6739.0,ALERTA: Entregado sin facturar
+ORD-0319,Importadora Fernando,Jorge Rodriguez,27,6736.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0363,Importadora Lopez,Luis Perez,24,6646.0,ALERTA: Entregado sin facturar
+ORD-0275,Ferreteria Fierro,Andres Garcia,33,6629.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0180,Almacenes José,Andres Garcia,28,6595.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0071,Importadora Fernando,Andres Garcia,29,6403.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0381,Almacenes José,Juan Carlos,17,6383.0,ALERTA: Entregado sin facturar
+ORD-0454,Almacenes José,Jorge Rodriguez,34,6287.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0012,Tienda Hernandez,Luis Perez,27,6243.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0148,Almacenes José,Jorge Rodriguez,30,6175.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0341,Tienda Hernandez,Juan Carlos,31,6166.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0205,Almacenes Pepe,Juan Carlos,34,6163.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0003,Importadora Lopez,Juan Carlos,7,6119.0,AUDITORIA: Falta foto de respaldo
+ORD-0251,Ferreteria Fierro,Andres Garcia,32,6055.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0084,Almacenes Pepe,Jorge Rodriguez,26,6020.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0441,Almacenes José,Luis Perez,30,5892.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0216,Almacenes Pepe,Luis Perez,5,5874.0,ALERTA: Entregado sin facturar
+ORD-0335,Tienda Hernandez,Luis Perez,28,5769.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0389,Importadora Fernando,Juan Carlos,28,5711.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0173,Almacenes Pepe,Andres Garcia,18,5708.0,AUDITORIA: Falta foto de respaldo
+ORD-0210,Importadora Lopez,Luis Perez,33,5671.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0188,Tienda Hernandez,Andres Garcia,12,5607.0,ALERTA: Entregado sin facturar
+ORD-0113,Ferreteria Fierro,Juan Carlos,29,5484.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0015,Almacenes Pepe,Juan Carlos,8,5381.0,ALERTA: Entregado sin facturar
+ORD-0258,Almacenes Pepe,Luis Perez,15,5339.0,ALERTA: Entregado sin facturar
+ORD-0075,Ferreteria Fierro,Jorge Rodriguez,32,5292.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0187,Almacenes José,Luis Perez,30,5261.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0483,Importadora Lopez,Andres Garcia,33,5041.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0027,Importadora Fernando,Juan Carlos,14,5017.0,ALERTA: Entregado sin facturar
+ORD-0060,Importadora Lopez,Juan Carlos,23,4959.0,ALERTA: Entregado sin facturar
+ORD-0238,Almacenes Pepe,Jorge Rodriguez,29,4848.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0255,Importadora Fernando,Jorge Rodriguez,28,4813.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0338,Almacenes José,Andres Garcia,33,4804.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0283,Importadora Lopez,Luis Perez,27,4579.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0146,Ferreteria Fierro,Jorge Rodriguez,13,4545.0,AUDITORIA: Falta foto de respaldo
+ORD-0243,Importadora Lopez,Juan Carlos,29,4470.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0345,Tienda Hernandez,Jorge Rodriguez,29,4414.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0256,Ferreteria Fierro,Luis Perez,33,4397.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0492,Importadora Fernando,Jorge Rodriguez,36,4200.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0106,Ferreteria Fierro,Luis Perez,31,4131.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0352,Importadora Lopez,Luis Perez,34,4115.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0332,Importadora Lopez,Juan Carlos,31,4050.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0366,Tienda Hernandez,Luis Perez,20,3997.0,ALERTA: Entregado sin facturar
+ORD-0239,Tienda Hernandez,Jorge Rodriguez,31,3947.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0133,Importadora Lopez,Luis Perez,28,3868.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0440,Almacenes Pepe,Juan Carlos,28,3860.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0417,Ferreteria Fierro,Juan Carlos,35,3764.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0228,Almacenes Pepe,Jorge Rodriguez,32,3689.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0200,Tienda Hernandez,Andres Garcia,36,3661.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0421,Ferreteria Fierro,Jorge Rodriguez,32,3654.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0272,Almacenes José,Jorge Rodriguez,25,3644.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0461,Almacenes José,Juan Carlos,16,3594.0,ALERTA: Entregado sin facturar
+ORD-0120,Tienda Hernandez,Jorge Rodriguez,27,3517.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0005,Importadora Lopez,Jorge Rodriguez,33,3491.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0111,Ferreteria Fierro,Luis Perez,31,3460.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0011,Importadora Lopez,Jorge Rodriguez,29,3170.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0199,Almacenes Pepe,Jorge Rodriguez,31,3148.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0021,Importadora Fernando,Andres Garcia,32,3132.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0371,Ferreteria Fierro,Andres Garcia,12,3118.0,AUDITORIA: Falta foto de respaldo
+ORD-0174,Ferreteria Fierro,Andres Garcia,30,3109.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0123,Tienda Hernandez,Jorge Rodriguez,10,3063.0,AUDITORIA: Falta foto de respaldo
+ORD-0384,Importadora Fernando,Juan Carlos,23,2930.0,AUDITORIA: Falta foto de respaldo
+ORD-0404,Importadora Fernando,Juan Carlos,13,2906.0,ALERTA: Entregado sin facturar
+ORD-0040,Almacenes Pepe,Luis Perez,21,2893.0,AUDITORIA: Falta foto de respaldo
+ORD-0091,Tienda Hernandez,Andres Garcia,33,2893.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0479,Importadora Fernando,Andres Garcia,28,2859.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0035,Tienda Hernandez,Juan Carlos,31,2825.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0024,Almacenes Pepe,Andres Garcia,31,2592.0,ALERTA: Entregado sin facturar
+ORD-0193,Tienda Hernandez,Andres Garcia,32,2589.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0473,Tienda Hernandez,Luis Perez,31,2535.0,ALERTA: Entregado sin facturar
+ORD-0181,Importadora Fernando,Luis Perez,27,2523.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0078,Ferreteria Fierro,Jorge Rodriguez,26,2496.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0006,Almacenes José,Luis Perez,30,2430.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0194,Importadora Lopez,Luis Perez,29,2428.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0176,Ferreteria Fierro,Luis Perez,16,2418.0,ALERTA: Entregado sin facturar
+ORD-0061,Importadora Fernando,Andres Garcia,30,2319.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0449,Almacenes José,Andres Garcia,27,2231.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0288,Almacenes Pepe,Juan Carlos,10,2170.0,ALERTA: Entregado sin facturar
+ORD-0212,Tienda Hernandez,Luis Perez,36,2049.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0407,Importadora Fernando,Andres Garcia,20,1977.0,ALERTA: Entregado sin facturar
+ORD-0293,Importadora Lopez,Juan Carlos,36,1686.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0336,Almacenes José,Jorge Rodriguez,27,1455.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0393,Tienda Hernandez,Jorge Rodriguez,5,1448.0,AUDITORIA: Falta foto de respaldo
+ORD-0156,Importadora Lopez,Luis Perez,35,1376.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0325,Importadora Lopez,Jorge Rodriguez,31,1309.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0137,Importadora Fernando,Andres Garcia,4,1293.0,AUDITORIA: Falta foto de respaldo
+ORD-0086,Ferreteria Fierro,Andres Garcia,24,1279.0,ALERTA: Entregado sin facturar
+ORD-0273,Almacenes José,Jorge Rodriguez,15,1277.0,AUDITORIA: Falta foto de respaldo
+ORD-0468,Ferreteria Fierro,Jorge Rodriguez,35,1259.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0070,Importadora Fernando,Andres Garcia,33,1206.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0446,Importadora Lopez,Luis Perez,27,1188.0,ALERTA: Entregado sin facturar
+ORD-0208,Almacenes Pepe,Jorge Rodriguez,4,1172.0,AUDITORIA: Falta foto de respaldo
+ORD-0442,Importadora Lopez,Juan Carlos,26,1127.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0069,Importadora Fernando,Jorge Rodriguez,23,1108.0,ALERTA: Entregado sin facturar
+ORD-0455,Importadora Lopez,Juan Carlos,29,1097.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0254,Almacenes José,Luis Perez,30,1046.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0007,Importadora Lopez,Jorge Rodriguez,5,989.0,ALERTA: Entregado sin facturar
+ORD-0082,Almacenes Pepe,Luis Perez,36,938.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0401,Importadora Fernando,Juan Carlos,28,935.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0171,Importadora Lopez,Luis Perez,29,840.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0480,Ferreteria Fierro,Andres Garcia,28,822.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0326,Almacenes Pepe,Jorge Rodriguez,36,813.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0488,Importadora Fernando,Luis Perez,14,659.0,ALERTA: Entregado sin facturar
+ORD-0368,Tienda Hernandez,Luis Perez,25,586.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0493,Ferreteria Fierro,Jorge Rodriguez,17,585.0,ALERTA: Entregado sin facturar
+ORD-0164,Importadora Lopez,Andres Garcia,31,484.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0144,Almacenes Pepe,Andres Garcia,26,475.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0476,Almacenes Pepe,Andres Garcia,11,290.0,ALERTA: Entregado sin facturar
+ORD-0277,Almacenes Pepe,Luis Perez,35,160.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0042,Ferreteria Fierro,Juan Carlos,30,106.0,SLA: Entrega fuera de tiempo (>24h)
+ORD-0901,NO REGISTRADO EN ERP,Juan Carlos,22,0,FUGA: Entregado sin registro en ERP
+ORD-0902,NO REGISTRADO EN ERP,Andres Garcia,10,0,FUGA: Entregado sin registro en ERP
+ORD-0903,NO REGISTRADO EN ERP,Andres Garcia,16,0,FUGA: Entregado sin registro en ERP
+ORD-0904,NO REGISTRADO EN ERP,Luis Perez,29,0,FUGA: Entregado sin registro en ERP
+ORD-0905,NO REGISTRADO EN ERP,Andres Garcia,15,0,FUGA: Entregado sin registro en ERP
+ORD-0906,NO REGISTRADO EN ERP,Juan Carlos,22,0,FUGA: Entregado sin registro en ERP
+ORD-0907,NO REGISTRADO EN ERP,Luis Perez,13,0,FUGA: Entregado sin registro en ERP
+ORD-0908,NO REGISTRADO EN ERP,Jorge Rodriguez,25,0,FUGA: Entregado sin registro en ERP
+ORD-0909,NO REGISTRADO EN ERP,Juan Carlos,14,0,FUGA: Entregado sin registro en ERP
+ORD-0910,NO REGISTRADO EN ERP,Andres Garcia,16,0,FUGA: Entregado sin registro en ERP
